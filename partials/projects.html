@@ -1,98 +1,29 @@
-    <section id="projects" class="max-w-7xl mx-auto px-5 lg:px-6 py-14">
-        <div class="mb-9">
-            <div class="section-kicker">Selected Work</div>
-            <h2 class="text-3xl lg:text-4xl font-bold mt-2">Systems built around real operational problems</h2>
-        </div>
-
-        <div class="grid md:grid-cols-2 gap-6">
-            <article class="project-card glass glass-hover rounded-[32px] overflow-hidden">
-                <div class="h-56 overflow-hidden"><img src="images/projects/spms-ars.png" class="project-image w-full h-full object-cover" alt="SPMS Annual Report System" onclick="openViewer(this.src)"></div>
-                <div class="p-7">
-                    <div class="text-xs uppercase tracking-[.18em] text-fuchsia-400">Government Performance Management</div>
-                    <h3 class="text-2xl font-bold mt-2">SPMS-ARS — Performance & Annual Reporting System</h3>
-                    <p class="text-zinc-400 mt-4">Designed to simplify and accelerate the generation of consolidated government performance reports, particularly IPCR, DPCR and OPCR, while using AI to assist performance-data processing and reporting.</p>
-                    <div class="mt-5 grid sm:grid-cols-2 gap-2 text-sm">
-                        <div class="chip rounded-xl p-3"><b>Problem:</b> time-consuming consolidation of IPCR, DPCR & OPCR</div>
-                        <div class="chip rounded-xl p-3"><b>Solution:</b> automated consolidation and report generation</div>
-                        <div class="chip rounded-xl p-3"><b>AI Integration:</b> assists analysis, summarization & performance-data processing</div>
-                        <div class="chip rounded-xl p-3">PHP • MariaDB • Docker • Nginx • AI/LLM</div>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card glass glass-hover rounded-[32px] overflow-hidden">
-                <div class="h-56 overflow-hidden"><img src="images/projects/workflow-system.png" class="project-image w-full h-full object-cover" alt="Document Routing and Workflow System" onclick="openViewer(this.src)"></div>
-                <div class="p-7">
-                    <div class="text-xs uppercase tracking-[.18em] text-blue-400">Government Workflow</div>
-                    <h3 class="text-2xl font-bold mt-2">Document Routing & Workflow System</h3>
-                    <p class="text-zinc-400 mt-4">Designed to improve routing visibility, accountability and coordination for physical documents moving through organizational processes.</p>
-                    <div class="mt-5 grid sm:grid-cols-2 gap-2 text-sm">
-                        <div class="chip rounded-xl p-3"><b>Problem:</b> difficult status tracking across offices</div>
-                        <div class="chip rounded-xl p-3"><b>Solution:</b> configurable routing and status history</div>
-                        <div class="chip rounded-xl p-3">Permissions, returns, approvals & audit trail</div>
-                        <div class="chip rounded-xl p-3">PHP • MariaDB • Docker • Nginx</div>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card glass glass-hover rounded-[32px] overflow-hidden">
-                <div class="h-56 overflow-hidden"><img src="images/projects/budget.png" class="project-image w-full h-full object-cover" alt="Budget and operational information system" onclick="openViewer(this.src)"></div>
-                <div class="p-7">
-                    <div class="text-xs uppercase tracking-[.18em] text-green-400">Government Operations</div>
-                    <h3 class="text-2xl font-bold mt-2">Budget & Operational Information System</h3>
-                    <p class="text-zinc-400 mt-4">Originally developed for document routing and transaction tracking, then expanded with operational data entry and report generation. Because transactions are associated with the employees who process them, the accumulated records can also be organized and counted to support employee accomplishment and organizational performance reporting.</p>
-                    <div class="mt-5 grid sm:grid-cols-2 gap-2 text-sm">
-                        <div class="chip rounded-xl p-3"><b>Problem:</b> difficult tracking of documents and operational transactions</div>
-                        <div class="chip rounded-xl p-3"><b>Solution:</b> centralized routing, transaction recording & reporting</div>
-                        <div class="chip rounded-xl p-3"><b>Additional capability:</b> employee activity, accomplishment & performance reports</div>
-                        <div class="chip rounded-xl p-3">PHP • MySQL/MariaDB • Web-based Government System</div>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card glass glass-hover rounded-[32px] overflow-hidden">
-                <div class="h-56 overflow-hidden"><img src="images/projects/waste-management.jpg" class="project-image w-full h-full object-cover" alt="Waste management platform" onclick="openViewer(this.src)"></div>
-                <div class="p-7">
-                    <div class="text-xs uppercase tracking-[.18em] text-cyan-400">Mobile & Field Operations</div>
-                    <h3 class="text-2xl font-bold mt-2">Waste Management Platform</h3>
-                    <p class="text-zinc-400 mt-4">Designed to digitize and organize waste-management field operations by capturing collection activities and operational data in the field, then bringing them into a centralized system for tracking, mapping and reporting.</p>
-                    <div class="mt-5 grid sm:grid-cols-2 gap-2 text-sm">
-                        <div class="chip rounded-xl p-3"><b>Problem:</b> field activities and collection records are difficult to systematically record, track & consolidate</div>
-                        <div class="chip rounded-xl p-3"><b>Solution:</b> mobile field-data capture with centralized monitoring, mapping & reporting</div>
-                        <div class="chip rounded-xl p-3"><b>Additional capability:</b> offline operation & synchronization for convenient field use</div>
-                        <div class="chip rounded-xl p-3">Android • Kotlin • Mapping • Offline Sync • Centralized Data</div>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card glass glass-hover rounded-[32px] overflow-hidden">
-                <div class="h-56 overflow-hidden"><img src="images/projects/lending.png" class="project-image w-full h-full object-cover" alt="Lending management system" onclick="openViewer(this.src)"></div>
-                <div class="p-7">
-                    <div class="text-xs uppercase tracking-[.18em] text-violet-400">Business Systems</div>
-                    <h3 class="text-2xl font-bold mt-2">CashZone — Lending & Loan Management</h3>
-                    <p class="text-zinc-400 mt-4">Organizes lending operations around customer records, loan transactions, monitoring and reports so day-to-day account activity can be managed from one system.</p>
-                    <div class="mt-5 grid sm:grid-cols-2 gap-2 text-sm">
-                        <div class="chip rounded-xl p-3"><b>Problem:</b> difficult tracking of borrowers, loans and transactions</div>
-                        <div class="chip rounded-xl p-3"><b>Solution:</b> centralized lending and account management</div>
-                        <div class="chip rounded-xl p-3">Customer records, transactions, monitoring & reporting</div>
-                        <div class="chip rounded-xl p-3">Database-backed Business Application</div>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card glass glass-hover rounded-[32px] overflow-hidden">
-                <div class="h-56 overflow-hidden"><img src="images/projects/vending.jpg" class="project-image w-full h-full object-cover" alt="Automated WiFi hotspot vending and monitoring system" onclick="openViewer(this.src)"></div>
-                <div class="p-7">
-                    <div class="text-xs uppercase tracking-[.18em] text-amber-400">Embedded & Automation</div>
-                    <h3 class="text-2xl font-bold mt-2">Smart Vending & WiFi Hotspot Monitoring</h3>
-                    <p class="text-zinc-400 mt-4">Designed to transform a ticket-based commercial WiFi hotspot business into a 24/7 unattended operation by automating customer access and payment handling while enabling remote monitoring and administration.</p>
-                    <div class="mt-5 grid sm:grid-cols-2 gap-2 text-sm">
-                        <div class="chip rounded-xl p-3"><b>Problem:</b> ticket-based hotspot service requires manual selling, supervision & on-site management</div>
-                        <div class="chip rounded-xl p-3"><b>Solution:</b> automated vending and access control for 24/7 unattended operation</div>
-                        <div class="chip rounded-xl p-3"><b>Remote capability:</b> monitoring, administration, device status & operational control</div>
-                        <div class="chip rounded-xl p-3">Arduino • ESP • Networking • Remote Monitoring • Software/Hardware Integration</div>
-                    </div>
-                </div>
-            </article>
-        </div>
-    </section>
+<section id="projects" class="max-w-7xl mx-auto px-5 lg:px-6 py-14">
+  <div class="mb-8"><div class="section-kicker">Selected work</div><h2 class="text-3xl lg:text-4xl font-bold mt-2">Projects &amp; delivered systems</h2></div>
+  <div class="grid md:grid-cols-2 gap-6">
+    <article class="glass rounded-3xl overflow-hidden">
+      <button type="button" class="block w-full h-52 relative overflow-hidden group text-left" aria-label="Enlarge SPMS-ARS — Performance & Annual Reporting System" onclick="openViewer(this.querySelector('img').src)"><img loading="lazy" decoding="async" src="images/projects/spms-ars.png" alt="SPMS-ARS — Performance & Annual Reporting System" class="w-full h-full object-cover"><span class="absolute bottom-3 right-3 bg-black/85 rounded-lg px-3 py-2 text-xs">Enlarge screenshot</span></button>
+      <div class="p-6 md:p-7"><p class="text-xs uppercase tracking-wider text-blue-300">Government performance management</p><h3 class="text-xl md:text-2xl font-bold mt-2">SPMS-ARS — Performance & Annual Reporting System</h3><p class="text-zinc-300 mt-3 leading-7">Automates consolidation of IPCR, DPCR and OPCR performance reports, with AI-assisted data processing, analysis and summarization.</p><p class="text-sm text-zinc-400 mt-4 pt-4 border-t border-white/10">PHP • MariaDB • Docker • Nginx • AI/LLM</p></div>
+    </article>
+    <article class="glass rounded-3xl overflow-hidden">
+      <button type="button" class="block w-full h-52 relative overflow-hidden group text-left" aria-label="Enlarge Document Routing & Workflow System" onclick="openViewer(this.querySelector('img').src)"><img loading="lazy" decoding="async" src="images/projects/workflow-system.png" alt="Document Routing & Workflow System" class="w-full h-full object-cover"><span class="absolute bottom-3 right-3 bg-black/85 rounded-lg px-3 py-2 text-xs">Enlarge screenshot</span></button>
+      <div class="p-6 md:p-7"><p class="text-xs uppercase tracking-wider text-blue-300">Government workflow</p><h3 class="text-xl md:text-2xl font-bold mt-2">Document Routing & Workflow System</h3><p class="text-zinc-300 mt-3 leading-7">Supports configurable routing, status history, permissions, returns, approvals and audit trails for physical documents.</p><p class="text-sm text-zinc-400 mt-4 pt-4 border-t border-white/10">PHP • MariaDB • Docker • Nginx</p></div>
+    </article>
+    <article class="glass rounded-3xl overflow-hidden">
+      <div class="h-52 flex flex-col justify-center p-7 bg-gradient-to-br from-blue-950/70 to-zinc-950"><span class="text-blue-300 text-sm font-medium">Government operations</span><span class="text-2xl font-semibold mt-2">Case study</span><span class="text-zinc-400 text-sm mt-2">Operational details available on request.</span></div>
+      <div class="p-6 md:p-7"><p class="text-xs uppercase tracking-wider text-blue-300">Government operations</p><h3 class="text-xl md:text-2xl font-bold mt-2">Budget & Operational Information System</h3><p class="text-zinc-300 mt-3 leading-7">Centralizes document routing, transaction recording and operational reporting. Employee-linked transactions also support accomplishment reporting.</p><p class="text-sm text-zinc-400 mt-4 pt-4 border-t border-white/10">PHP • MySQL/MariaDB</p></div>
+    </article>
+    <article class="glass rounded-3xl overflow-hidden">
+      <button type="button" class="block w-full h-52 relative overflow-hidden group text-left" aria-label="Enlarge Waste Management Platform" onclick="openViewer(this.querySelector('img').src)"><img loading="lazy" decoding="async" src="images/projects/waste-management.jpg" alt="Waste Management Platform" class="w-full h-full object-cover"><span class="absolute bottom-3 right-3 bg-black/85 rounded-lg px-3 py-2 text-xs">Enlarge screenshot</span></button>
+      <div class="p-6 md:p-7"><p class="text-xs uppercase tracking-wider text-blue-300">Mobile & field operations</p><h3 class="text-xl md:text-2xl font-bold mt-2">Waste Management Platform</h3><p class="text-zinc-300 mt-3 leading-7">Captures collection activities in the field, including offline operation and synchronization, with centralized mapping, monitoring and reporting.</p><p class="text-sm text-zinc-400 mt-4 pt-4 border-t border-white/10">Android • Kotlin • Mapping • Offline synchronization</p></div>
+    </article>
+    <article class="glass rounded-3xl overflow-hidden">
+      <div class="h-52 flex flex-col justify-center p-7 bg-gradient-to-br from-blue-950/70 to-zinc-950"><span class="text-blue-300 text-sm font-medium">Business systems</span><span class="text-2xl font-semibold mt-2">Case study</span><span class="text-zinc-400 text-sm mt-2">Operational details available on request.</span></div>
+      <div class="p-6 md:p-7"><p class="text-xs uppercase tracking-wider text-blue-300">Business systems</p><h3 class="text-xl md:text-2xl font-bold mt-2">CashZone — Lending & Loan Management</h3><p class="text-zinc-300 mt-3 leading-7">Centralizes borrower records, loan transactions, account monitoring and lending reports.</p><p class="text-sm text-zinc-400 mt-4 pt-4 border-t border-white/10">Database-backed application</p></div>
+    </article>
+    <article class="glass rounded-3xl overflow-hidden">
+      <button type="button" class="block w-full h-52 relative overflow-hidden group text-left" aria-label="Enlarge Smart Vending & WiFi Hotspot Monitoring" onclick="openViewer(this.querySelector('img').src)"><img loading="lazy" decoding="async" src="images/projects/vending.jpg" alt="Smart Vending & WiFi Hotspot Monitoring" class="w-full h-full object-cover"><span class="absolute bottom-3 right-3 bg-black/85 rounded-lg px-3 py-2 text-xs">Enlarge screenshot</span></button>
+      <div class="p-6 md:p-7"><p class="text-xs uppercase tracking-wider text-blue-300">Embedded & automation</p><h3 class="text-xl md:text-2xl font-bold mt-2">Smart Vending & WiFi Hotspot Monitoring</h3><p class="text-zinc-300 mt-3 leading-7">Automates customer access and payment handling for unattended WiFi operations, with remote monitoring and administration.</p><p class="text-sm text-zinc-400 mt-4 pt-4 border-t border-white/10">Arduino • ESP • Networking • Hardware integration</p></div>
+    </article>
+  </div>
+</section>

@@ -16,8 +16,8 @@ TEMPLATE = ROOT / "index.template.html"
 OUTPUT = ROOT / "index.html"
 MARKER = "<!-- PORTFOLIO_PARTIALS -->"
 SECTIONS = (
-    "background", "navigation", "hero", "about", "credentials", "experience",
-    "projects", "technical-skills", "evidence", "training", "future",
+    "background", "navigation", "hero", "projects", "about", "technical-skills",
+    "experience", "opensource", "credentials", "evidence", "training", "profiles",
     "contact", "footer", "image-viewer",
 )
 SPECIALIZED_TEMPLATE = ROOT / "pages" / "page.template.html"
